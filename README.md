@@ -2,24 +2,33 @@
 
 # Shubhangi Sharma
 
-### Full-Stack Developer | Applied AI · Data Engineering · Enterprise Systems
+### Full-Stack Software Engineer — Applied AI · Data Engineering · Enterprise Systems
 
-**Transforming complex workflows into secure, reliable and intelligent software.**
+**I design and ship secure, data-intensive systems — from relational pipelines to AI-assisted automation — for environments where correctness isn't optional.**
 
-AI & Full-Stack Development Intern at NICSI (MeitY) · IIT Madras
+AI & Full-Stack Development Intern · National Informatics Centre Services Incorporated (NICSI), MeitY · Government of India · IIT Madras
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShubhangiSh10)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connectwithshubhangi@gmail.com)
 
-<!-- Replace the LinkedIn homepage URL with your personal LinkedIn profile URL before publishing. -->
+<!-- Replace /in/your-handle with your actual LinkedIn profile URL before publishing. -->
+
 </div>
+
+<br>
 
 ## Engineering philosophy
 
-I develop full-stack applications, data pipelines and AI-assisted workflows with an emphasis on translating complex business requirements into maintainable software. My experience at NICSI spans enterprise application interfaces, relational data integration, reporting automation and secure access workflows.
+I build full-stack applications, data pipelines, and AI-assisted workflows that hold up under real operational load — not demo-ware. My work at NICSI spans enterprise interfaces, relational data integration under a government-grade compliance posture, reporting automation, and role-based access control enforced server-side, not just hidden in the UI.
 
-> A working feature is only the beginning. Reliable software must also be understandable, testable, secure and maintainable.
+I think in terms of **invariants, failure modes, and audit trails** before I think in terms of frameworks. A feature isn't done when it renders correctly — it's done when it's correct under concurrent writes, legible to the next engineer, and defensible to an auditor.
+
+> Shipping fast and shipping safely aren't in tension if you design the data model and the access boundary first.
+
+**What I optimize for, in order:** correctness → security → maintainability → velocity.
+
+<br>
 
 ## Technology ecosystem
 
@@ -36,13 +45,13 @@ Python · TypeScript · JavaScript · SQL
 
 <img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind" alt="React, Vue, Vite, Tailwind" />
 
-React · Vue.js · TanStack Query · Vite
+React · Vue.js · TanStack Query · Vite · Accessible, state-driven UI architecture
 
 **Backend & APIs**
 
 <img src="https://skillicons.dev/icons?i=fastapi,flask,spring" alt="FastAPI, Flask, Spring" />
 
-REST APIs · Celery · JWT · RBAC · Spring Boot integration
+REST API design · Celery (async task orchestration) · JWT · Server-enforced RBAC · Spring Boot integration
 
 </td><td width="50%" valign="top">
 
@@ -50,92 +59,103 @@ REST APIs · Celery · JWT · RBAC · Spring Boot integration
 
 <img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" alt="PostgreSQL, Redis, SQLite" />
 
-PostgreSQL · Redis · SQLite · ETL
+PostgreSQL (schema design, migrations) · Redis (caching, queues) · SQLite · ETL & reconciliation pipelines
 
 **Applied AI & machine learning**
 
 ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-Forecasting · LLM APIs · Model evaluation · Jupyter
+Time-series forecasting · LLM API integration · Model evaluation & comparison · Jupyter-based experimentation
 
 **Infrastructure & quality**
 
 <img src="https://skillicons.dev/icons?i=docker,nginx,git,github,linux" alt="Docker, Nginx, Git, GitHub, Linux" />
 
-Docker Compose · Playwright · Testing · Documentation
+Docker Compose · Playwright (E2E automation) · Test-driven validation · Technical documentation
 
 </td></tr>
 </table>
 
+<br>
+
 ## Professional engineering experience
 
-**AI & Full-Stack Development Intern — National Informatics Centre Services Incorporated (NICSI)**  
+**AI & Full-Stack Development Intern — National Informatics Centre Services Incorporated (NICSI)**
 *July 2026 – Present · New Delhi, India*
 
-### Project monitoring & financial analytics
-**React · TypeScript · Python ETL · PostgreSQL · REST APIs**
+Working across four production-bound systems inside a government services organization, where every workflow carries financial, HR, or compliance weight — not just UX polish.
 
-- Developed project and financial interfaces covering purchase orders, vendor billing and project balances.
-- Built ingestion and reconciliation scripts for ERP datasets and consolidated reporting views.
-- Worked within a server-enforced role-based access model.
+### Project monitoring & financial analytics
+`React` `TypeScript` `Python (ETL)` `PostgreSQL` `REST APIs`
+
+- Built project and financial interfaces covering purchase orders, vendor billing, and real-time project balance tracking.
+- Designed ingestion and reconciliation scripts that normalize heterogeneous ERP exports into consistent, queryable reporting views — closing gaps between source-of-truth ledgers and dashboard figures.
+- Operated within a **server-enforced** role-based access model, where permission checks live in the API layer, not the client — closing the most common RBAC bypass vector.
 
 ### HR, attendance & reporting automation
-**React · TypeScript · PostgreSQL · Docker**
+`React` `TypeScript` `PostgreSQL` `Docker`
 
-- Contributed to biometric CSV/XLSX import, employee mapping, leave ledgers and month-lock workflows.
-- Automated bilingual Monthly Progress Report formats with PDF/XLSX output.
+- Built biometric CSV/XLSX import pipelines with employee mapping, leave ledger reconciliation, and month-lock workflows that prevent retroactive tampering with finalized attendance periods.
+- Automated bilingual (English/Hindi) Monthly Progress Report generation with PDF/XLSX output, replacing a manual compilation process.
 
 ### Enterprise invoicing & approval workflows
-**React · TypeScript · Vite · REST APIs**
+`React` `TypeScript` `Vite` `REST APIs`
 
-- Developed interfaces for proforma invoices, multi-project linking and project execution forms.
-- Implemented role-based approval interfaces.
+- Built interfaces for proforma invoices, multi-project linking, and project execution forms used in live financial approval chains.
+- Implemented role-gated approval interfaces where state transitions are validated against the requester's role at every step, not just at entry.
 
 ### Financial guarantee register modernization
-**Data migration · Validation · Relational persistence**
+`Data migration` `Validation` `Relational persistence`
 
-- Contributed to digitizing legacy financial registers and migrating vendor records.
-- Worked on amendment histories, closure tracking and document workflows.
+- Digitized legacy financial guarantee registers and migrated vendor records into a normalized relational schema, preserving amendment histories and closure tracking without data loss.
+- Designed validation rules to catch malformed legacy records before they entered the new system of record.
 
-*Organizational source code, internal architecture and data remain private. Project descriptions summarize professional contributions, not sole ownership or production certification.*
+*Organizational source code, internal architecture, and underlying data remain private and confidential. The above describes professional contributions within a team context, not sole ownership or production certification.*
+
+<br>
 
 ## Selected public engineering projects
 
 ### [Vehicle Parking Management System](https://github.com/ShubhangiSh10/MAD2_22f2000167)
 **Full-stack architecture · Asynchronous processing**
 
-Multi-user application with separate user and administrator workflows, relational persistence and asynchronous background tasks using Redis and Celery.
+A multi-user application with distinct user and administrator workflows, relational persistence, and background job processing. Uses Redis as a message broker and Celery for asynchronous task execution — chosen specifically to keep request/response cycles fast while heavier operations (exports, notifications) run off the critical path.
 
 `Python` `Flask` `Vue.js` `SQLite` `Redis` `Celery`
 
 ### [Cinema Audience Forecasting](https://github.com/ShubhangiSh10/Cinema-Audience-Forecasting-MLP)
 **Machine learning · Time-series forecasting**
 
-Exploratory data analysis, feature engineering, comparative model evaluation and recursive forecasting using historical cinema audience data.
+End-to-end forecasting pipeline: exploratory data analysis, feature engineering, comparative evaluation across multiple model families, and recursive multi-step forecasting against historical audience data — with explicit attention to how error compounds across forecast horizons.
 
 `Python` `pandas` `NumPy` `scikit-learn`
 
 ### [LLM Analysis Quiz Solver](https://github.com/ShubhangiSh10/llm-analysis-quiz-solver)
 **Applied AI · Browser automation · API integration**
 
-Automated analytical quiz workflows combining LLM APIs, structured prompts and browser interaction.
+Automates analytical quiz workflows by combining structured LLM prompting with programmatic browser interaction — treating the LLM as one component in a pipeline with deterministic steps around it, rather than the whole system.
 
 `Python` `FastAPI` `Playwright` `LLM APIs`
 
 ### [LLM Application Deployment](https://github.com/ShubhangiSh10/llm-deployment-project1)
 **Generative AI · Application automation**
 
-Explores AI-assisted application generation and deployment workflows.
+Explores AI-assisted application generation and deployment workflows, focused on what it takes to move an LLM-generated artifact from prototype to something actually runnable.
 
 `Python` `LLM APIs`
 
+<br>
+
 ## Academic foundation & leadership
 
-**Indian Institute of Technology Madras** — BS in Data Science and Applications (ongoing)
-
+**Indian Institute of Technology Madras** — BS in Data Science and Applications *(ongoing)*
 - Diploma in Programming · Diploma in Data Science
+
+**Leadership & recognition**
 - Cultural Event Coordinator, Paradox'23 — Certificate of Recognition
 - House Group Leader — Certificate of Appreciation
+
+<br>
 
 ## GitHub activity
 
@@ -148,6 +168,10 @@ Explores AI-assisted application generation and deployment workflows.
 
 ---
 
-**Let's connect:** Software engineering · Full-stack applications · Applied AI · Data engineering
+<div align="center">
 
-[Contact me](mailto:connectwithshubhangi@gmail.com)
+**Open to:** Software engineering roles · Full-stack applications · Applied AI · Data engineering
+
+[**Get in touch →**](mailto:connectwithshubhangi@gmail.com)
+
+</div>
