@@ -1,109 +1,153 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Shubhangi Sharma — Full-Stack Development, Applied AI and Data Engineering" width="100%" />
+# Shubhangi Sharma
 
-[![Email](https://img.shields.io/badge/Email-Contact-334155?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connectwithshubhangi@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ShubhangiSh10-181717?style=for-the-badge&logo=github)](https://github.com/ShubhangiSh10)
+### Full-Stack Developer | Applied AI · Data Engineering · Enterprise Systems
 
+**Transforming complex workflows into secure, reliable and intelligent software.**
+
+AI & Full-Stack Development Intern at NICSI (MeitY) · IIT Madras
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShubhangiSh10)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:connectwithshubhangi@gmail.com)
+
+<!-- Replace the LinkedIn homepage URL with your personal LinkedIn profile URL before publishing. -->
 </div>
 
-## 01 / Engineering with purpose
+## Engineering philosophy
 
-I turn complex business workflows and fragmented data into structured web applications. At **NICSI (MeitY)**, I contribute to e-Governance software through frontend engineering, API integration, data pipelines and workflow automation. My foundation in Data Science at **IIT Madras** informs how I approach software, analytics and applied AI.
+I develop full-stack applications, data pipelines and AI-assisted workflows with an emphasis on translating complex business requirements into maintainable software. My experience at NICSI spans enterprise application interfaces, relational data integration, reporting automation and secure access workflows.
 
-```yaml
-role: AI & Full-Stack Development Intern
-focus: [Enterprise software, Applied AI, Data engineering]
-approach: [Secure workflows, Maintainability, Reproducibility]
-```
+> A working feature is only the beginning. Reliable software must also be understandable, testable, secure and maintainable.
 
-## 02 / Engineering experience
+## Technology ecosystem
 
-**NICSI — National Informatics Centre Services Incorporated**  
-AI & Full-Stack Development Intern · July 2026 – Present
+<table>
+<tr><td width="50%" valign="top">
 
-- Develop React and TypeScript interfaces integrated with REST APIs and role-based access controls.
-- Build Python ingestion and validation workflows for relational data and reporting.
-- Translate operational rules into application workflows, dashboards and automated reports.
-- Contribute to testing, debugging, documentation and containerized development.
+**Languages & foundations**
 
-**Domains:** Project monitoring · HR automation · Financial registers · Enterprise invoicing
+<img src="https://skillicons.dev/icons?i=py,ts,js,html,css" alt="Python, TypeScript, JavaScript, HTML, CSS" />
 
-Organizational code and data remain private. The projects below are independent academic and portfolio work.
-
-## 03 / Technology arsenal
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-EAB308?style=for-the-badge&logo=javascript&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge&logo=postgresql&logoColor=white)
+Python · TypeScript · JavaScript · SQL
 
 **Frontend engineering**
 
-![React](https://img.shields.io/badge/React-087EA4?style=for-the-badge&logo=react&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-16A34A?style=for-the-badge&logo=vuedotjs&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-0891B2?style=for-the-badge&logo=tailwindcss&logoColor=white) ![TanStack Query](https://img.shields.io/badge/TanStack%20Query-C2410C?style=for-the-badge&logo=reactquery&logoColor=white)
+<img src="https://skillicons.dev/icons?i=react,vue,vite,tailwind" alt="React, Vue, Vite, Tailwind" />
 
-**Backend & API engineering**
+React · Vue.js · TanStack Query · Vite
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-334155?style=for-the-badge&logo=flask&logoColor=white) ![Spring Boot integration](https://img.shields.io/badge/Spring%20Boot%20integration-4D7C0F?style=for-the-badge&logo=springboot&logoColor=white) ![Celery](https://img.shields.io/badge/Celery-15803D?style=for-the-badge&logo=celery&logoColor=white)
+**Backend & APIs**
 
-**Databases & data engineering**
+<img src="https://skillicons.dev/icons?i=fastapi,flask,spring" alt="FastAPI, Flask, Spring" />
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC2626?style=for-the-badge&logo=redis&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-4338CA?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-2563EB?style=for-the-badge&logo=numpy&logoColor=white)
+REST APIs · Celery · JWT · RBAC · Spring Boot integration
+
+</td><td width="50%" valign="top">
+
+**Data & persistence**
+
+<img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" alt="PostgreSQL, Redis, SQLite" />
+
+PostgreSQL · Redis · SQLite · ETL
 
 **Applied AI & machine learning**
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-C2410C?style=for-the-badge&logo=scikitlearn&logoColor=white) ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-475569?style=for-the-badge) ![Jupyter](https://img.shields.io/badge/Jupyter-C2410C?style=for-the-badge&logo=jupyter&logoColor=white)
+![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
 
-**DevOps & quality**
+Forecasting · LLM APIs · Model evaluation · Jupyter
 
-![Docker](https://img.shields.io/badge/Docker-2563EB?style=for-the-badge&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-C2410C?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-15803D?style=for-the-badge&logo=nginx&logoColor=white) ![Playwright](https://img.shields.io/badge/Playwright-15803D?style=for-the-badge)
+**Infrastructure & quality**
 
-## 04 / Featured builds
+<img src="https://skillicons.dev/icons?i=docker,nginx,git,github,linux" alt="Docker, Nginx, Git, GitHub, Linux" />
 
-### [Vehicle Parking Management ↗](https://github.com/ShubhangiSh10/MAD2_22f2000167)
+Docker Compose · Playwright · Testing · Documentation
 
-Multi-user parking workflows with asynchronous background processing.
+</td></tr>
+</table>
 
-`Python · Flask · Vue.js · Redis · Celery`
+## Professional engineering experience
 
-### [Cinema Audience Forecasting ↗](https://github.com/ShubhangiSh10/Cinema-Audience-Forecasting-MLP)
+**AI & Full-Stack Development Intern — National Informatics Centre Services Incorporated (NICSI)**  
+*July 2026 – Present · New Delhi, India*
 
-Feature engineering, model comparison and recursive time-series forecasting.
+### Project monitoring & financial analytics
+**React · TypeScript · Python ETL · PostgreSQL · REST APIs**
 
-`Python · Pandas · scikit-learn`
+- Developed project and financial interfaces covering purchase orders, vendor billing and project balances.
+- Built ingestion and reconciliation scripts for ERP datasets and consolidated reporting views.
+- Worked within a server-enforced role-based access model.
 
-### [LLM Analysis Quiz Solver ↗](https://github.com/ShubhangiSh10/llm-analysis-quiz-solver)
+### HR, attendance & reporting automation
+**React · TypeScript · PostgreSQL · Docker**
 
-Analytical task automation combining LLM APIs with browser interactions.
+- Contributed to biometric CSV/XLSX import, employee mapping, leave ledgers and month-lock workflows.
+- Automated bilingual Monthly Progress Report formats with PDF/XLSX output.
 
-`Python · FastAPI · Playwright`
+### Enterprise invoicing & approval workflows
+**React · TypeScript · Vite · REST APIs**
 
-### [LLM Application Deployment ↗](https://github.com/ShubhangiSh10/llm-deployment-project1)
+- Developed interfaces for proforma invoices, multi-project linking and project execution forms.
+- Implemented role-based approval interfaces.
 
-AI-assisted application generation and deployment workflows.
+### Financial guarantee register modernization
+**Data migration · Validation · Relational persistence**
 
-`Python · LLM APIs`
+- Contributed to digitizing legacy financial registers and migrating vendor records.
+- Worked on amendment histories, closure tracking and document workflows.
 
-## 05 / Engineering interests
+*Organizational source code, internal architecture and data remain private. Project descriptions summarize professional contributions, not sole ownership or production certification.*
 
-- Secure API design, authorization and auditable workflows
-- Reliable data ingestion and validation pipelines
-- Applied AI, model evaluation and reproducible experiments
-- Automated testing and developer experience
+## Selected public engineering projects
 
-## 06 / Education
+### [Vehicle Parking Management System](https://github.com/ShubhangiSh10/MAD2_22f2000167)
+**Full-stack architecture · Asynchronous processing**
 
-**Indian Institute of Technology Madras**  
-BS in Data Science and Applications — ongoing  
-Diploma in Programming · Diploma in Data Science
+Multi-user application with separate user and administrator workflows, relational persistence and asynchronous background tasks using Redis and Celery.
+
+`Python` `Flask` `Vue.js` `SQLite` `Redis` `Celery`
+
+### [Cinema Audience Forecasting](https://github.com/ShubhangiSh10/Cinema-Audience-Forecasting-MLP)
+**Machine learning · Time-series forecasting**
+
+Exploratory data analysis, feature engineering, comparative model evaluation and recursive forecasting using historical cinema audience data.
+
+`Python` `pandas` `NumPy` `scikit-learn`
+
+### [LLM Analysis Quiz Solver](https://github.com/ShubhangiSh10/llm-analysis-quiz-solver)
+**Applied AI · Browser automation · API integration**
+
+Automated analytical quiz workflows combining LLM APIs, structured prompts and browser interaction.
+
+`Python` `FastAPI` `Playwright` `LLM APIs`
+
+### [LLM Application Deployment](https://github.com/ShubhangiSh10/llm-deployment-project1)
+**Generative AI · Application automation**
+
+Explores AI-assisted application generation and deployment workflows.
+
+`Python` `LLM APIs`
+
+## Academic foundation & leadership
+
+**Indian Institute of Technology Madras** — BS in Data Science and Applications (ongoing)
+
+- Diploma in Programming · Diploma in Data Science
+- Cultural Event Coordinator, Paradox'23 — Certificate of Recognition
+- House Group Leader — Certificate of Appreciation
+
+## GitHub activity
+
+<div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=ShubhangiSh10&show_icons=true&theme=transparent&hide_border=true" alt="GitHub activity statistics" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShubhangiSh10&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Languages in public repositories" />
+</div>
+
+*Language statistics describe repository composition, not proficiency.*
 
 ---
 
-<div align="center">
+**Let's connect:** Software engineering · Full-stack applications · Applied AI · Data engineering
 
-**Build with purpose. Engineer with precision.**
-
-Open to early-career software engineering, full-stack and applied AI opportunities.
-
-[Get in touch](mailto:connectwithshubhangi@gmail.com)
-
-</div>
+[Contact me](mailto:connectwithshubhangi@gmail.com)
